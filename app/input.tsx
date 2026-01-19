@@ -76,11 +76,11 @@ export default function InputScreen() {
           What happened?
         </Text>
 
-        <View style={[styles.inputContainer, { backgroundColor: "#F2F2F7" }]}>
+        <View style={[styles.inputContainer, { backgroundColor: theme.card }]}>
           <TextInput
             style={[styles.input, { color: theme.text }]}
             placeholder="Paste messages or describe what happened"
-            placeholderTextColor="#8E8E93"
+            placeholderTextColor={theme.icon}
             multiline
             textAlignVertical="top"
             value={text}
@@ -88,16 +88,22 @@ export default function InputScreen() {
           />
         </View>
 
-        <Text style={styles.helperText}>Short excerpts work best</Text>
+        <Text style={[styles.helperText, { color: theme.icon }]}>
+          Short excerpts work best
+        </Text>
 
         <TouchableOpacity
-          style={styles.uploadContainer}
+          style={[styles.uploadContainer, { borderColor: theme.border }]}
           onPress={handleUploadScreenshot}
         >
-          <View style={styles.uploadIconCircle}>
-            <Ionicons name="image-outline" size={24} color="#636366" />
+          <View
+            style={[styles.uploadIconCircle, { backgroundColor: theme.card }]}
+          >
+            <Ionicons name="image-outline" size={24} color={theme.icon} />
           </View>
-          <Text style={styles.uploadText}>Upload screenshot</Text>
+          <Text style={[styles.uploadText, { color: theme.text }]}>
+            Upload screenshot
+          </Text>
         </TouchableOpacity>
       </ScrollView>
 
@@ -105,12 +111,18 @@ export default function InputScreen() {
         <TouchableOpacity
           style={[
             styles.analyzeButton,
-            { backgroundColor: text.trim() ? "#4A443F" : "#AEAIB2" },
+            {
+              backgroundColor: text.trim()
+                ? theme.buttonBackground
+                : theme.icon,
+            },
           ]}
           onPress={handleAnalyze}
           disabled={!text.trim()}
         >
-          <Text style={styles.analyzeButtonText}>Analyze</Text>
+          <Text style={[styles.analyzeButtonText, { color: theme.buttonText }]}>
+            Analyze
+          </Text>
         </TouchableOpacity>
       </View>
     </SafeAreaView>

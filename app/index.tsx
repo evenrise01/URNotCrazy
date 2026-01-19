@@ -22,7 +22,7 @@ export default function DisclaimerScreen() {
       <View style={styles.content}>
         <View style={styles.headerSpacer} />
 
-        <View style={[styles.iconContainer, { backgroundColor: "#F2F2F2" }]}>
+        <View style={[styles.iconContainer, { backgroundColor: theme.card }]}>
           <Ionicons name="sparkles-outline" size={32} color={theme.text} />
         </View>
 
@@ -48,10 +48,12 @@ export default function DisclaimerScreen() {
 
         <View style={styles.footer}>
           <TouchableOpacity
-            style={[styles.button, { backgroundColor: "#4A443F" }]}
+            style={[styles.button, { backgroundColor: theme.tint }]}
             onPress={handleAgree}
           >
-            <Text style={styles.buttonText}>Continue</Text>
+            <Text style={[styles.buttonText, { color: theme.buttonText }]}>
+              Continue
+            </Text>
           </TouchableOpacity>
         </View>
       </View>

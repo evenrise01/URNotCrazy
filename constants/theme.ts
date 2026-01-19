@@ -10,34 +10,34 @@ const tintColorDark = "#fff";
 
 export const Colors = {
   light: {
-    text: "#1C1C1E", // Near black
-    background: "#FFFFFF",
-    tint: "#4A443F", // Dark charcoal/brown from screenshots
-    icon: "#8E8E93",
-    tabIconDefault: "#8E8E93",
-    tabIconSelected: "#4A443F",
-    card: "#F2F2F7", // Light grey for inputs/cards
-    border: "#E5E5EA",
-    notification: "#FF3B30",
-    locked: "#F2F2F7",
-    evidence: "#E8F2F0", // Light minty green/blue often used in calm apps
+    text: "#1E1E1E", // Primary Text
+    background: "#F7F6F5", // Warm off-white
+    tint: "#8B2F3C", // Muted Crimson (Primary CTA)
+    icon: "#6B6B6B", // Secondary Text
+    tabIconDefault: "#6B6B6B",
+    tabIconSelected: "#8B2F3C",
+    card: "#FFFFFF", // White cards on off-white bg
+    border: "#E3E1DF", // Borders
+    notification: "#8B2F3C", // Use primary CTA for notifs/highlights
+    locked: "#E3E1DF",
+    evidence: "#E5D2D6", // Soft rose tint (Secondary CTA/Highlight)
     buttonText: "#FFFFFF",
-    buttonBackground: "#4A443F",
+    buttonBackground: "#8B2F3C",
   },
   dark: {
-    text: "#E5E5E7",
-    background: "#000000",
-    tint: "#FFFFFF",
-    icon: "#8E8E93",
-    tabIconDefault: "#8E8E93",
-    tabIconSelected: "#FFFFFF",
+    text: "#EDEDED",
+    background: "#121212",
+    tint: "#C4525F",
+    icon: "#9BA1A6",
+    tabIconDefault: "#9BA1A6",
+    tabIconSelected: "#C4525F",
     card: "#1C1C1E",
     border: "#38383A",
-    notification: "#FF453A",
-    locked: "#1C1C1E",
-    evidence: "#1B2E28",
-    buttonText: "#000000",
-    buttonBackground: "#FFFFFF",
+    notification: "#C4525F",
+    locked: "#2C2C2E",
+    evidence: "#2A1A1C",
+    buttonText: "#FFFFFF",
+    buttonBackground: "#C4525F",
   },
 };
 
